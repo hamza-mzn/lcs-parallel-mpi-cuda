@@ -1,0 +1,13 @@
+__pycache__/
+.venv/
+.env
+bin/
+build/
+dist/
+*.o
+*.key
+llm_cache/
+unsw_data/
+unsw_nb15_repo/
+.ipynb_checkpoints/
+local.settings.json
